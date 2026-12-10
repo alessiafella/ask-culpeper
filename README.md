@@ -1,5 +1,7 @@
 # Ask Culpeper 🌿
 
+🇮🇹 [Leggi in italiano](README_IT.md)
+
 **A multilingual RAG chatbot on Nicholas Culpeper's 17th-century herbal**, with hybrid retrieval, safety guardrails and systematic evaluation.
 
 Ask a question in Italian (or English) and the assistant answers in modern Italian, using only passages from *The Complete Herbal* (Nicholas Culpeper, 1653) and citing every source.
